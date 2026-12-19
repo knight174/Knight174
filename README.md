@@ -34,12 +34,12 @@
 </p>
 
 <p>
-  Currently, the weather is: <b>14°C, feels like 11°C, <i>阴</i></b>
+  Currently, the weather is: <b>13°C, feels like 10°C, <i>阴</i></b>
 </p>
 
 ------------
 
 <p align="center">
-This <i>README</i> file is generated <b>every 1 hour</b>!</br>Last refresh: 12月19日星期六 GMT+8 09:50
+This <i>README</i> file is generated <b>every 1 hour</b>!</br>Last refresh: 12月19日星期六 GMT+8 15:19
 </p>
 
